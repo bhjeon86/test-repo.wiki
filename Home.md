@@ -1,4 +1,4 @@
 Welcome to the test-repo wiki!
 
 
-$$\sum{a}$$
+$$ 2^2 = 4 $$  
